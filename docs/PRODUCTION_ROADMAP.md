@@ -3,7 +3,7 @@
 ## Implemented in this release
 
 - English-language, responsive product-discovery storefront.
-- Owner-supplied imagery for all 41 product entries, with preserved image originals.
+- Photographic catalog covering all 41 product entries, with archived originals and optimized derivatives.
 - Eight sport categories, searchable product catalog and price/sort filters.
 - Product details, quick view, wishlist, bag drawer and full cart.
 - Client-side preview checkout and browser-local preview order history.

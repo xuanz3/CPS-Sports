@@ -1,8 +1,8 @@
-# CPS SPORTS — Supplied Image Manifest
+# CPS SPORTS — Image Asset Manifest
 
 Original photographs are archived in `assets/originals` and optimised WebP derivatives in `assets/products` / `assets/editorial`.
 
-These images were provided by the project owner, and third-party usage rights must be confirmed before public commercial deployment.
+The project owner provided the source image collection. Third-party usage rights must be confirmed before public commercial deployment.
 
 | Original archive path | Dimensions | Notes |
 | --- | --- | --- |
@@ -54,4 +54,4 @@ These images were provided by the project owner, and third-party usage rights mu
 
 Selective high-contrast cutouts are available for these 7 studio photographs: basketball-72897001_orange, basketball-56206301_orangeblack, fitness-423989, fitness-420574, football-74162101_yellow, table-tennis-736848, volleyball-58004201.
 
-All 41 product cards use one unique owner-supplied product image each. No artificial resolution enhancement is claimed.
+Each of the 41 product cards uses a distinct photograph from the source catalog. Derivatives retain the original image resolution.

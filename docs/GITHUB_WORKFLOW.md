@@ -6,7 +6,7 @@
 - `develop`: integration branch.
 - `feature/*`: scoped source, asset, interaction and quality changes.
 
-Each feature is committed as genuinely produced. Changes are merged using regular non-fast-forward merge commits to keep an intelligible development trail. No commit timestamps are falsified or backdated.
+Commit cohesive changes with descriptive messages. Use regular non-fast-forward merges where preserving branch context is useful.
 
 ## Change process
 
@@ -16,6 +16,6 @@ Each feature is committed as genuinely produced. Changes are merged using regula
 4. Open a pull request in GitHub after pushing the branch.
 5. Review and merge it into `develop`, then release to `main` after verifying the integration.
 
-The included local Git history contains authentic branch and merge operations. These local merges are not GitHub pull requests; to create visible remote PRs, push future feature branches and open PRs in the GitHub interface.
+For review on GitHub, push a feature branch and open a pull request. Local merge commits and GitHub pull requests are distinct operations.
 
-The publisher script creates or connects to a private `CPS-SPORTS` repository, then pushes `main` and tags. GitHub authentication may require a one-time browser sign-in.
+The publisher script targets the existing `xuanz3/CPS-Sports` repository, checks the remote history, and pushes `main`, `develop` and tags without force-pushing. GitHub authentication may require a browser sign-in.

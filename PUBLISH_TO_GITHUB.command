@@ -7,7 +7,7 @@ DISPLAY='https://github.com/xuanz3/CPS-Sports'
 
 echo 'CPS SPORTS — GitHub Publisher'
 echo "Target: $DISPLAY"
-echo 'Publishing genuine Git commits. No timestamps are changed.'
+echo 'Checking repository and publishing branches.'
 echo
 
 stop() {
@@ -19,7 +19,7 @@ stop() {
 }
 
 command -v git >/dev/null 2>&1 || stop 'Git is not installed. Install Xcode Command Line Tools: xcode-select --install'
-git rev-parse --is-inside-work-tree >/dev/null 2>&1 || stop 'Git history missing. Unzip the FULL source archive, not the deploy ZIP.'
+git rev-parse --is-inside-work-tree >/dev/null 2>&1 || stop 'Not a Git checkout. Clone the source repository before publishing.'
 
 if git remote get-url origin >/dev/null 2>&1; then
   EXISTING="$(git remote get-url origin)"
@@ -51,7 +51,7 @@ if [ -n "$REMOTE_HEADS" ]; then
 fi
 
 echo
-echo 'Uploading main (with its full merge/commit history)...'
+echo 'Pushing main...'
 git push --set-upstream origin main || stop 'Main push failed. Check your GitHub login/permissions.'
 
 echo 'Uploading develop branch and release tags...'

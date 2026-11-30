@@ -1,4 +1,4 @@
-"""Preserve user supplied originals and generate sharp WebP storefront derivatives.
+"""Archive source photographs and generate optimized WebP storefront derivatives.
 
 Run: python3 tools/import_user_assets.py /path/to/Pics
 All originals remain included so regenerated assets remain traceable.
@@ -19,7 +19,7 @@ for folder,category in PRODUCT_DIRS.items():
   if photo.resolve()!=target.resolve():
    target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(photo,target)
   image=ImageOps.exif_transpose(Image.open(photo)).convert('RGB')
-  # Keep the provided 1000x1000 original resolution; do not upscale or fabricate detail.
+  # Preserve the 1000x1000 source resolution without upscaling.
   path=ROOT/'assets'/'products'/f'{category}-{photo.stem.replace("Rebel_", "").replace("_hi-res", "")}.webp'
   image.save(path,'WEBP',quality=94,method=6)
   count+=1

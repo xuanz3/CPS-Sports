@@ -1,23 +1,23 @@
 # CPS SPORTS
 
-**Equipment for Every Move.** A premium multi-sport storefront with a motion-led interface, built around an owner-supplied product catalog.
+**Equipment for Every Move.** A premium multi-sport storefront with a motion-led interface, with a curated product catalog.
 
 **Digital experience, interface direction and implementation: Xuanze Chen.**
 
 ## Run on a Mac
 
-1. Extract the source archive.
+1. Clone the repository: `git clone https://github.com/xuanz3/CPS-Sports.git`.
 2. Double-click `START_LOCAL.command`.
 3. The storefront opens at <http://127.0.0.1:4186>.
 
 Or use the terminal:
 
 ```bash
-cd CPS-SPORTS
-python3 -m http.server 4186
+cd CPS-Sports
+python3 -m http.server 4186 --bind 127.0.0.1
 ```
 
-No package installation, API key, account or database is required to explore the local storefront. The project uses browser-native JavaScript modules and CSS, without a framework runtime.
+The local preview supports navigation from the home page; direct loading of client-side routes requires a static host with SPA fallback. No package installation, API key, account or database is required to explore the local storefront. The project uses browser-native JavaScript modules and CSS, without a framework runtime.
 
 ## Pages and interactions
 
@@ -31,7 +31,7 @@ No package installation, API key, account or database is required to explore the
 | Bag | `/cart` | Slide-over cart, full cart, quantity updates, totals |
 | Checkout | `/checkout` | Validated preview-order form (no payment) |
 | Account | `/account` | Local wishlist and preview-order history; no authentication |
-| Journal | `/journal` | Editorial content using the supplied sports imagery |
+| Journal | `/journal` | Editorial content featuring sports photography |
 | Our story | `/about` | Brand story and discreet Xuanze Chen design signature |
 | Help | `/support` | Information and accessible FAQ accordions |
 
@@ -50,15 +50,15 @@ See [`docs/MOTION_SYSTEM.md`](docs/MOTION_SYSTEM.md) and [`docs/DESIGN_SYSTEM.md
 
 ## Catalog and image policy
 
-- `41` product photographs supplied in `Pics.zip` (1000 × 1000 each).
-- `4` additional editorial photographs from the same archive.
-- Original user-uploaded files preserved under `assets/originals/` in the source archive.
+- 41 product photographs (1000 × 1000 each), sourced from the original `Pics.zip` image collection.
+- 4 additional editorial photographs from the same collection.
+- Original photographs are retained under `assets/originals/`.
 - High-quality WebP derivatives under `assets/products/` and `assets/editorial/`.
 - Selective transparent derivatives on **seven high-contrast products**; other originals are kept on a matching light studio background to protect white details and fine racquet strings.
-- No generated products, invented higher-resolution detail, or legacy product photos appear on the live storefront.
+- The current storefront uses the photographic catalog rather than the earlier synthetic concept imagery; derivatives retain the source resolution.
 - Filenames and image-source mapping are tracked in [`docs/ASSET_MANIFEST.md`](docs/ASSET_MANIFEST.md).
 
-**Rights:** the uploaded photographs appear to include third-party product/brand imagery. Before a public commercial launch or redistribution, the owner must confirm licensing for the product photos, brand marks and editorial photographs. Product names describe identifiable imagery; prices are illustrative, not vendor quotes or verified offers.
+**Rights:** the catalog includes third-party product and brand imagery. Before a public commercial launch or redistribution, the owner must confirm licensing for the product photos, brand marks and editorial photographs. Product names describe identifiable imagery; prices are illustrative, not vendor quotes or verified offers.
 
 ## Develop and test
 
@@ -70,7 +70,7 @@ npm test        # 11 storefront data, routes, cart, checkout and motion tests
 npm run build   # Produce deployable output in dist/
 ```
 
-The archive includes a real Git repository with separate development branches and merge commits. Double-click `PUBLISH_TO_GITHUB.command` on macOS to publish the existing Git history to **[xuanz3/CPS-Sports](https://github.com/xuanz3/CPS-Sports)**. The script checks the existing remote branch before pushing, uploads `main` and `develop`, and publishes release tags. It will not force-push, overwrite remote history, or backdate commits. If macOS blocks launching the script, open Terminal in this folder and run `bash PUBLISH_TO_GITHUB.command`. Authentication is handled by GitHub CLI if installed, otherwise Git uses the credentials configured on your Mac.
+The source is maintained at **[xuanz3/CPS-Sports](https://github.com/xuanz3/CPS-Sports)**. Run the quality checks before pushing changes or opening a pull request. The optional macOS publishing script, `bash PUBLISH_TO_GITHUB.command`, checks the remote and pushes `main`, `develop` and tags without forcing updates. It uses GitHub CLI or existing Git credentials. See [Git workflow](docs/GITHUB_WORKFLOW.md) for branch and review conventions.
 
 ### Cloudflare Pages
 
