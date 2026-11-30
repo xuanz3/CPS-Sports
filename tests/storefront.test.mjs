@@ -81,6 +81,11 @@ test('checkout creates local preview orders without simulating a real transactio
  assert.equal(location.pathname,'/order-success');assert.match(app.innerHTML,/No payment was taken/);
  assert.equal(storage.get('cps-sports-cart'),'[]');
  assert.match(storage.get('cps-sports-orders'),/CPS-PRE-/);
+ assert.doesNotMatch(storage.get('cps-sports-orders'),/Test Guest|test@example.com|Example St/);
+ assert.ok(JSON.parse(storage.get('cps-sports-orders')).every(order=>!('name' in order)));
+});
+test('malformed percent encoding does not crash route rendering',()=>{
+ assert.doesNotThrow(()=>route('/%E0%A4%A'));
 });
 test('every public route renders complete English markup',()=>{
  for(const page of ['/','/shop','/sports/badminton','/sports/fitness','/sports/volleyball','/sports/tennis','/sports/table-tennis','/sports/football','/sports/basketball','/sports/accessories','/products/football-74162101_yellow','/cart','/wishlist','/account','/about','/journal','/support','/missing']){
