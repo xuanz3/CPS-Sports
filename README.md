@@ -1,6 +1,8 @@
 # CPS SPORTS
 
-**Equipment for Every Move.** A premium multi-sport storefront with a motion-led interface, with a curated product catalog.
+[Live preview](https://cps-sports.pages.dev/)
+
+A sports equipment shop prototype built with browser-native JavaScript and CSS. It includes eight sport collections, product search, a cart, wishlist and a simulated checkout.
 
 **Digital experience, interface direction and implementation: Xuanze Chen.**
 
@@ -35,7 +37,7 @@ The local preview supports navigation from the home page; direct loading of clie
 | Our story | `/about` | Brand story and discreet Xuanze Chen design signature |
 | Help | `/support` | Information and accessible FAQ accordions |
 
-### Interaction quality
+### Interface behaviour
 
 - Navigation: animated underline, category megamenu, hover and focus states.
 - Product cards: responsive cursor glow, slow image scale, lift and shadow, quick-view and add-to-bag overlays.
@@ -85,4 +87,4 @@ Connect the GitHub repository to Cloudflare Pages:
 
 ## Production boundary
 
-This version is a fully browsable **storefront preview**, not a live transactional retailer. Cart, wishlist and preview orders use `localStorage`. Checkout does not charge cards or send orders. Backend authentication, inventory, payment processing, shipping and email integration have not been connected. See [`docs/PRODUCTION_ROADMAP.md`](docs/PRODUCTION_ROADMAP.md) before enabling sales.
+This is a storefront preview, not a live shop. Cart, wishlist and preview orders use `localStorage`. Checkout does not charge cards or send orders. Backend authentication, inventory, payment processing, shipping and email integration have not been connected. See [`docs/PRODUCTION_ROADMAP.md`](docs/PRODUCTION_ROADMAP.md) before enabling sales.

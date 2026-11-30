@@ -1,6 +1,6 @@
 # CPS SPORTS — Motion Specification
 
-Motion is a primary part of the interface, not an afterthought. Every transition must explain an affordance or maintain spatial continuity.
+The table records the intended transition timings for navigation, product browsing and checkout interactions.
 
 | Element | Behaviour | Timing |
 | --- | --- | --- |
