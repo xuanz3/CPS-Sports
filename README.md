@@ -72,7 +72,7 @@ npm test        # 11 storefront data, routes, cart, checkout and motion tests
 npm run build   # Produce deployable output in dist/
 ```
 
-The source is maintained at **[xuanz3/CPS-Sports](https://github.com/xuanz3/CPS-Sports)**. Run the quality checks before pushing changes or opening a pull request. The optional macOS publishing script, `bash PUBLISH_TO_GITHUB.command`, checks the remote and pushes `main`, `develop` and tags without forcing updates. It uses GitHub CLI or existing Git credentials. See [Git workflow](docs/GITHUB_WORKFLOW.md) for branch and review conventions.
+The source is maintained at **[xuanz3/CPS-Sports](https://github.com/xuanz3/CPS-Sports)**. Run the quality checks before pushing changes or opening a pull request. See [Git workflow](docs/GITHUB_WORKFLOW.md) for branch and review conventions.
 
 ### Cloudflare Pages
 
